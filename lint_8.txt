@@ -1,0 +1,10 @@
+﻿
+> porfolio@0.0.0 lint
+> eslint .
+
+
+D:\dineshportfolio\myportfolio-main\src\components\sections\Hero.tsx
+  3:10  error  'SiFacebook' is defined but never used  @typescript-eslint/no-unused-vars
+
+Γ£û 1 problem (1 error, 0 warnings)
+
